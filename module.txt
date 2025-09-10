@@ -1,0 +1,24 @@
+Here are five recent papers (2025–2023) on multimodal multidisease image classification, organized chronologically with direct links and brief descriptions for each study.
+2025
+Multimodal Feature Distinguishing and Deep Learning for Lung Disease
+	•	Title: Multimodal feature distinguishing and deep learning approach to detect lung disease from MRI images
+	•	Summary: Proposes a transformer-based method for feature differentiation in MRI lung images, improving disease recognition and sensitivity using multimodal analysis.
+	•	Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12397230/
+Review of Multimodal Medical Image Classification
+	•	Title: A Review of Multimodal Medical Image Classification Based on Deep Learning
+	•	Summary: Surveys model-based and model-independent fusion techniques, focusing on neural networks for integrating imaging modalities in disease diagnosis and highlighting future trends.
+	•	Link: https://drpress.org/ojs/index.php/mmaa/article/view/30315
+Temporal Decomposition Network for Multimodal Fusion
+	•	Title: Multimodal medical image fusion combining saliency and adversarial networks
+	•	Summary: Introduces a deep learning architecture (TDN) that uses saliency perception and GANs for better multimodal image fusion; demonstrates improved diagnostic accuracy across multiple disease types.
+	•	Link: https://www.nature.com/articles/s41598-025-95147-y
+2024
+Multimodal Classification in Alzheimer’s and Cognitive Disorders
+	•	Title: Multimodal classification of Alzheimer’s disease and mild cognitive impairment: empirical review
+	•	Summary: Presents a CNN-based multimodal classification framework fusing MRI and PET data with transfer learning; offers enhanced interpretability and robustness for multidisease diagnosis.
+	•	Link: https://www.nature.com/articles/s41598-024-52185-2
+2023
+Deep Residual Learning for Multimodal Medical Images
+	•	Title: Multi-modal medical image classification using deep residual learning
+	•	Summary: Focuses on bridging the semantic gap in classification tasks using deep learning for multimodal medical images, improving performance by fusing diverse modalities.
+	•	Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10309999/
